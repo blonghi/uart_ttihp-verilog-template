@@ -1,11 +1,11 @@
 `default_nettype none
 
 module receiver (
-    input clk,
-    input rst_n,
+    input wire clk,
+    input wire rst_n,
 
-    input rx_enb,  // rx baud tick 
-    input rx,
+    input wire rx_enb,  // rx baud tick 
+    input wire rx,
 
     output reg rx_sync,
     output reg [7:0] rx_data,
@@ -127,5 +127,58 @@ module receiver (
     end
   end
 
+  //ASSUMPTIONS
+  //rx enb is only high for 1 clock
+  as_rx_enb_one_cycle:
+    assume property (@(posedge clk) disable iff (!rst_n)
+      rx_enb |=> !rx_enb);
 
+  //COVERS
+  //can we go from idle to start
+  c_rx_frame_starts:
+    cover property (@(posedge clk) disable iff (!rst_n)
+      state == IDLE ##1 state == START);
+
+  //can we receive a valid byte
+  c_rx_frame_done:
+    cover property (@(posedge clk) disable iff (!rst_n) rx_valid);
+
+  //ASSERTS: white-box
+  //a falling edge in idle starts the frame
+  a_rx_starts:
+    assert property (@(posedge clk) disable iff (!rst_n)
+      state == IDLE && falling_edge |=> state == START && rx_sync);
+
+  //a tick in start takes us to data
+  a_start_data:
+    assert property (@(posedge clk) disable iff (!rst_n)
+      state== START && rx_enb |=> state == DATA);
+
+  //the last tick of bit 7 takes us to stop
+  a_data_stop:
+    assert property (@(posedge clk) disable iff (!rst_n)
+      state == DATA && rx_enb && bit_index == 8 && rx_counter == 15
+      |=> state == STOP);
+
+  //a high stop bit makes rx_valid go high
+  a_good_stop:
+    assert property (@(posedge clk) disable iff (!rst_n)
+      state == STOP && rx_enb && rx_counter== 8 && rx_s |=> rx_valid);
+
+  //a low stop bit leaves rx_valid low
+  a_bad_stop:
+    assert property (@(posedge clk) disable iff (!rst_n)
+      state == STOP && rx_enb && rx_counter == 8 && !rx_s |=> !rx_valid);
+
+  //ASSERTS: black-box
+  //rx_sync is only high for 1 clock
+  a_rx_sync_one_cycle:
+    assert property (@(posedge clk) disable iff (!rst_n)
+      rx_sync |=> !rx_sync);
+
+  //rx_valid is only high for 1 clock
+  a_rx_valid_one_cycle:
+    assert property (@(posedge clk) disable iff (!rst_n)
+      rx_valid |=> !rx_valid);
+      
 endmodule
