@@ -1,0 +1,207 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+    Host Name: cadpc01.ee.columbia.edu
+    User Name: kb3643
+    Printed on: Wednesday, Dec 9, 2026 06:58:45 PM EST
+    Working Directory: /homes/user/stud/fall26/kb3643/tt_um_uart
+
+
+==============================================================
+RESULTS
+==============================================================
+
+-------------------------------------------------------------------------------------------------------------------------
+       Name                                                             |    Result    |  Engine  |  Bound  |  Time    
+-------------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]--------------------------------------------------------------------------------------------------------
+[1]   uart_sec_top.c_sec_tx_low                                              covered         N             3    0.010 s      
+[2]   uart_sec_top.c_sec_rx_starts                                           covered         N             4    0.006 s      
+[3]   uart_sec_top.a_sec_tx                                                  proven          Tri    Infinite    4.924 s      
+[4]   uart_sec_top.a_sec_rx_valid                                            proven          Tri    Infinite    4.031 s      
+[5]   uart_sec_top.a_sec_rx_data                                             proven          Tri    Infinite    5.141 s      
+[6]   uart_sec_top.a_sec_tx_enb                                              proven          Tri    Infinite    5.175 s      
+[7]   uart_sec_top.a_sec_rx_enb                                              undetermined    Ht      2519 -     899.334 s    
+[8]   uart_sec_top.a_sec_tx_sync                                             proven          Tri    Infinite    4.972 s      
+[9]   uart_sec_top.a_sec_rx_sync                                             undetermined    Ht      2519 -     899.334 s    
+[10]  uart_sec_top.u_baud1.c_tx_fires                                        covered         J      654 - 5122  1.212 s      
+[11]  uart_sec_top.u_baud1.c_rx_fires                                        covered         Ht          160    4.542 s      
+[12]  uart_sec_top.u_baud1.a_rx_upper_bound                                  proven          Hp     Infinite    1.019 s      
+[13]  uart_sec_top.u_baud1.a_rx_enb_on_time                                  undetermined    Ht      2519 -     899.347 s    
+[14]  uart_sec_top.u_baud1.a_rx_enb_on_time:precondition1                    covered         Ht          163    5.007 s      
+[15]  uart_sec_top.u_baud1.a_tx_count_reset                                  proven          Hp     Infinite    1.020 s      
+[16]  uart_sec_top.u_baud1.a_tx_count_reset:precondition1                    covered         N             2    0.010 s      
+[17]  uart_sec_top.u_baud1.a_tx_counts_up                                    proven          N      Infinite    0.012 s      
+[18]  uart_sec_top.u_baud1.a_tx_counts_up:precondition1                      covered         PRE           1    0.000 s      
+[19]  uart_sec_top.u_baud1.a_rx_continues                                    undetermined    Ht      2519 -     899.362 s    
+[20]  uart_sec_top.u_baud1.a_rx_continues:precondition1                      covered         L      443 - 483   45.283 s     
+[21]  uart_sec_top.u_tx1.as_wr_enb_1_cycle:precondition1                     covered         PRE           1    0.000 s      
+[22]  uart_sec_top.u_tx1.as_tx_enb_restarts:precondition1                    unprocessed     ?          1 -     0.000 s      disabled
+[23]  uart_sec_top.u_tx1.as_tx_enb_starts:precondition1                      unprocessed     ?          1 -     0.000 s      disabled
+[24]  uart_sec_top.u_tx1.as_tx_gap:precondition1                             unprocessed     ?          1 -     0.000 s      disabled
+[25]  uart_sec_top.u_tx1.as_tx_enb_quiet_after_sync:precondition1            unprocessed     ?          1 -     0.000 s      disabled
+[26]  uart_sec_top.u_tx1.c_tx_frame_starts                                   covered         N             2    0.010 s      
+[27]  uart_sec_top.u_tx1.c_tx_frame_done                                     covered         J      831 - 51203  40.954 s    
+[28]  uart_sec_top.u_tx1.c_tx_back_to_back                                   covered         J      5124 - 51204  47.847 s   
+[29]  uart_sec_top.u_tx1.c_tx_busy_write                                     covered         N         2 - 3    0.010 s      
+[30]  uart_sec_top.u_tx1.c_tx_data_one                                       covered         J      654 - 5123  1.759 s      
+[31]  uart_sec_top.u_tx1.a_idle_high                                         undetermined    Ht      2519 -     899.636 s    
+[32]  uart_sec_top.u_tx1.a_idle_high:precondition1                           covered         PRE           1    0.000 s      
+[33]  uart_sec_top.u_tx1.a_tx_pulls_low                                      proven          Hp     Infinite    3.321 s      
+[34]  uart_sec_top.u_tx1.a_tx_pulls_low:precondition1                        covered         PRE           1    0.000 s      
+[35]  uart_sec_top.u_tx1.a_tx_pulls_low:precondition2                        covered         N             2    0.010 s      
+[36]  uart_sec_top.u_tx1.a_tx_sync_fires                                     proven          PRE    Infinite    0.000 s      
+[37]  uart_sec_top.u_tx1.a_tx_sync_fires:precondition1                       covered         PRE           1    0.000 s      
+[38]  uart_sec_top.u_tx1.a_byte_stable                                       proven          Hp     Infinite    1.020 s      
+[39]  uart_sec_top.u_tx1.a_byte_stable:precondition1                         covered         N             2    0.010 s      
+[40]  uart_sec_top.u_tx1.a_start_data                                        undetermined    Bcustom2     (132)  15.938 s    
+[41]  uart_sec_top.u_tx1.a_start_data:precondition1                          covered         N             2    0.010 s      
+[42]  uart_sec_top.u_tx1.a_data_stop                                         undetermined    Bcustom2    (1188)  16.016 s    
+[43]  uart_sec_top.u_tx1.a_data_stop:precondition1                           covered         J      654 - 5123  1.759 s      
+[44]  uart_sec_top.u_tx1.a_stop_idle                                         proven          Hp     Infinite    3.321 s      
+[45]  uart_sec_top.u_tx1.a_stop_idle:precondition1                           covered         J      669 - 46082  20.121 s    
+[46]  uart_sec_top.u_tx1.a_stop_idle:precondition2                           unreachable     Oh     Infinite    191.787 s    
+[47]  uart_sec_top.u_tx1.a_tx_sync_one_cycle                                 proven          Hp     Infinite    3.321 s      
+[48]  uart_sec_top.u_tx1.a_tx_sync_one_cycle:precondition1                   covered         N             2    0.010 s      
+[49]  uart_sec_top.u_tx1.a_busy_write_ignored                                proven          Hp     Infinite    3.321 s      
+[50]  uart_sec_top.u_tx1.a_busy_write_ignored:precondition1                  covered         N         2 - 3    0.010 s      
+[51]  uart_sec_top.u_tx1.a_tx_start_bit_low                                  proven          Hp     Infinite    5.333 s      
+[52]  uart_sec_top.u_tx1.a_tx_start_bit_low:precondition1                    covered         N         2 - 3    0.010 s      
+[53]  uart_sec_top.u_tx1.g_data_bit[1].a_tx_data_bit                         proven          Tricustom14  Infinite  24.766 s 
+[54]  uart_sec_top.u_tx1.g_data_bit[1].a_tx_data_bit:precondition1           covered         J      654 - 5122  1.212 s      
+[55]  uart_sec_top.u_tx1.g_data_bit[2].a_tx_data_bit                         proven          Tricustom14  Infinite  22.149 s 
+[56]  uart_sec_top.u_tx1.g_data_bit[2].a_tx_data_bit:precondition1           covered         J      654 - 10242  2.716 s     
+[57]  uart_sec_top.u_tx1.g_data_bit[3].a_tx_data_bit                         undetermined    Tri    29771 -     22.897 s     
+[58]  uart_sec_top.u_tx1.g_data_bit[3].a_tx_data_bit:precondition1           covered         J      654 - 15362  4.831 s     
+[59]  uart_sec_top.u_tx1.g_data_bit[4].a_tx_data_bit                         proven          Tri    Infinite    45.156 s     
+[60]  uart_sec_top.u_tx1.g_data_bit[4].a_tx_data_bit:precondition1           covered         J      658 - 20482  6.569 s     
+[61]  uart_sec_top.u_tx1.g_data_bit[5].a_tx_data_bit                         undetermined    Ht      2518 -     899.092 s    
+[62]  uart_sec_top.u_tx1.g_data_bit[5].a_tx_data_bit:precondition1           covered         J      659 - 25602  8.538 s     
+[63]  uart_sec_top.u_tx1.g_data_bit[6].a_tx_data_bit                         proven          Tricustom14  Infinite  24.475 s 
+[64]  uart_sec_top.u_tx1.g_data_bit[6].a_tx_data_bit:precondition1           covered         J      664 - 30722  11.186 s    
+[65]  uart_sec_top.u_tx1.g_data_bit[7].a_tx_data_bit                         undetermined    Ht      2518 -     899.092 s    
+[66]  uart_sec_top.u_tx1.g_data_bit[7].a_tx_data_bit:precondition1           covered         J      667 - 35842  14.038 s    
+[67]  uart_sec_top.u_tx1.g_data_bit[8].a_tx_data_bit                         proven          Tricustom14  Infinite  28.489 s 
+[68]  uart_sec_top.u_tx1.g_data_bit[8].a_tx_data_bit:precondition1           covered         J      668 - 40962  16.166 s    
+[69]  uart_sec_top.u_tx1.a_tx_stop_bit                                       undetermined    Tri     3847 -     0.005 s      
+[70]  uart_sec_top.u_tx1.a_tx_stop_bit:precondition1                         covered         J      668 - 46082  20.121 s    
+[71]  uart_sec_top.u_rx1.as_rx_enb_one_cycle:precondition1                   covered         Ht          160    4.542 s      
+[72]  uart_sec_top.u_rx1.c_rx_frame_starts                                   covered         N         2 - 4    0.006 s      
+[73]  uart_sec_top.u_rx1.c_rx_frame_done                                     covered         J      673 - 49125  36.427 s    
+[74]  uart_sec_top.u_rx1.a_rx_starts                                         proven          Hp     Infinite    1.020 s      
+[75]  uart_sec_top.u_rx1.a_rx_starts:precondition1                           covered         N         2 - 3    0.010 s      
+[76]  uart_sec_top.u_rx1.a_start_data                                        proven          Hp     Infinite    1.020 s      
+[77]  uart_sec_top.u_rx1.a_start_data:precondition1                          covered         Ht          160    4.705 s      
+[78]  uart_sec_top.u_rx1.a_data_stop                                         proven          Hp     Infinite    1.020 s      
+[79]  uart_sec_top.u_rx1.a_data_stop:precondition1                           covered         J      668 - 46244  24.879 s    
+[80]  uart_sec_top.u_rx1.a_good_stop                                         proven          Hp     Infinite    1.020 s      
+[81]  uart_sec_top.u_rx1.a_good_stop:precondition1                           covered         J      670 - 49124  29.265 s    
+[82]  uart_sec_top.u_rx1.a_bad_stop                                          proven          Hp     Infinite    3.321 s      
+[83]  uart_sec_top.u_rx1.a_bad_stop:precondition1                            covered         J      672 - 49124  32.064 s    
+[84]  uart_sec_top.u_rx1.a_rx_sync_one_cycle                                 proven          Hp     Infinite    3.322 s      
+[85]  uart_sec_top.u_rx1.a_rx_sync_one_cycle:precondition1                   covered         N             4    0.006 s      
+[86]  uart_sec_top.u_rx1.a_rx_valid_one_cycle                                proven          Hp     Infinite    3.322 s      
+[87]  uart_sec_top.u_rx1.a_rx_valid_one_cycle:precondition1                  covered         J      673 - 49125  36.427 s    
+[88]  uart_sec_top.u_baud2.c_tx_fires                                        covered         J      654 - 5122  1.212 s      
+[89]  uart_sec_top.u_baud2.c_rx_fires                                        covered         Ht          160    4.542 s      
+[90]  uart_sec_top.u_baud2.a_rx_upper_bound                                  proven          Hp     Infinite    1.020 s      
+[91]  uart_sec_top.u_baud2.a_rx_enb_on_time                                  proven          Tricustom14  Infinite  16.788 s 
+[92]  uart_sec_top.u_baud2.a_rx_enb_on_time:precondition1                    covered         Ht          163    5.213 s      
+[93]  uart_sec_top.u_baud2.a_tx_count_reset                                  proven          Hp     Infinite    1.020 s      
+[94]  uart_sec_top.u_baud2.a_tx_count_reset:precondition1                    covered         N             2    0.010 s      
+[95]  uart_sec_top.u_baud2.a_tx_counts_up                                    proven          Mpcustom4  Infinite  12.370 s   
+[96]  uart_sec_top.u_baud2.a_tx_counts_up:precondition1                      covered         PRE           1    0.000 s      
+[97]  uart_sec_top.u_baud2.a_rx_continues                                    undetermined    Ht      2518 -     899.103 s    
+[98]  uart_sec_top.u_baud2.a_rx_continues:precondition1                      covered         L      442 - 483   45.283 s     
+[99]  uart_sec_top.u_tx2.as_wr_enb_1_cycle:precondition1                     covered         PRE           1    0.000 s      
+[100] uart_sec_top.u_tx2.as_tx_enb_restarts:precondition1                    unprocessed     ?          1 -     0.000 s      disabled
+[101] uart_sec_top.u_tx2.as_tx_enb_starts:precondition1                      unprocessed     ?          1 -     0.000 s      disabled
+[102] uart_sec_top.u_tx2.as_tx_gap:precondition1                             unprocessed     ?          1 -     0.000 s      disabled
+[103] uart_sec_top.u_tx2.as_tx_enb_quiet_after_sync:precondition1            unprocessed     ?          1 -     0.000 s      disabled
+[104] uart_sec_top.u_tx2.c_tx_frame_starts                                   covered         N             2    0.010 s      
+[105] uart_sec_top.u_tx2.c_tx_frame_done                                     covered         J      685 - 51203  40.954 s    
+[106] uart_sec_top.u_tx2.c_tx_back_to_back                                   covered         J      694 - 51204  47.847 s    
+[107] uart_sec_top.u_tx2.c_tx_busy_write                                     covered         N         2 - 3    0.010 s      
+[108] uart_sec_top.u_tx2.c_tx_data_one                                       covered         J      654 - 5123  1.759 s      
+[109] uart_sec_top.u_tx2.a_idle_high                                         proven          Tricustom14  Infinite  15.384 s 
+[110] uart_sec_top.u_tx2.a_idle_high:precondition1                           covered         PRE           1    0.000 s      
+[111] uart_sec_top.u_tx2.a_tx_pulls_low                                      proven          Hp     Infinite    3.322 s      
+[112] uart_sec_top.u_tx2.a_tx_pulls_low:precondition1                        covered         PRE           1    0.000 s      
+[113] uart_sec_top.u_tx2.a_tx_pulls_low:precondition2                        covered         N             2    0.010 s      
+[114] uart_sec_top.u_tx2.a_tx_sync_fires                                     proven          PRE    Infinite    0.000 s      
+[115] uart_sec_top.u_tx2.a_tx_sync_fires:precondition1                       covered         PRE           1    0.000 s      
+[116] uart_sec_top.u_tx2.a_byte_stable                                       proven          Hp     Infinite    1.021 s      
+[117] uart_sec_top.u_tx2.a_byte_stable:precondition1                         covered         N             2    0.010 s      
+[118] uart_sec_top.u_tx2.a_start_data                                        undetermined    Bcustom2     (129)  6.944 s     
+[119] uart_sec_top.u_tx2.a_start_data:precondition1                          covered         N             2    0.010 s      
+[120] uart_sec_top.u_tx2.a_data_stop                                         undetermined    Bcustom2     (244)  2.002 s     
+[121] uart_sec_top.u_tx2.a_data_stop:precondition1                           covered         J      654 - 5123  1.759 s      
+[122] uart_sec_top.u_tx2.a_stop_idle                                         proven          Hp     Infinite    3.322 s      
+[123] uart_sec_top.u_tx2.a_stop_idle:precondition1                           covered         J      5120 - 46082  20.121 s   
+[124] uart_sec_top.u_tx2.a_stop_idle:precondition2                           unreachable     Oh     Infinite    191.788 s    
+[125] uart_sec_top.u_tx2.a_tx_sync_one_cycle                                 proven          Hp     Infinite    3.322 s      
+[126] uart_sec_top.u_tx2.a_tx_sync_one_cycle:precondition1                   covered         N             2    0.010 s      
+[127] uart_sec_top.u_tx2.a_busy_write_ignored                                proven          Hp     Infinite    3.322 s      
+[128] uart_sec_top.u_tx2.a_busy_write_ignored:precondition1                  covered         N         2 - 3    0.010 s      
+[129] uart_sec_top.u_tx2.a_tx_start_bit_low                                  proven          Hp     Infinite    5.333 s      
+[130] uart_sec_top.u_tx2.a_tx_start_bit_low:precondition1                    covered         N         2 - 3    0.010 s      
+[131] uart_sec_top.u_tx2.g_data_bit[1].a_tx_data_bit                         undetermined    Oh      5121 -     280.083 s    
+[132] uart_sec_top.u_tx2.g_data_bit[1].a_tx_data_bit:precondition1           covered         J      654 - 5122  1.212 s      
+[133] uart_sec_top.u_tx2.g_data_bit[2].a_tx_data_bit                         undetermined    Ht      2518 -     899.221 s    
+[134] uart_sec_top.u_tx2.g_data_bit[2].a_tx_data_bit:precondition1           covered         J      654 - 10242  2.716 s     
+[135] uart_sec_top.u_tx2.g_data_bit[3].a_tx_data_bit                         proven          Tri    Infinite    51.309 s     
+[136] uart_sec_top.u_tx2.g_data_bit[3].a_tx_data_bit:precondition1           covered         J      654 - 15362  4.831 s     
+[137] uart_sec_top.u_tx2.g_data_bit[4].a_tx_data_bit                         undetermined    Ht      2518 -     899.285 s    
+[138] uart_sec_top.u_tx2.g_data_bit[4].a_tx_data_bit:precondition1           covered         J      658 - 20482  6.569 s     
+[139] uart_sec_top.u_tx2.g_data_bit[5].a_tx_data_bit                         undetermined    Ht      2518 -     899.325 s    
+[140] uart_sec_top.u_tx2.g_data_bit[5].a_tx_data_bit:precondition1           covered         J      659 - 25602  8.538 s     
+[141] uart_sec_top.u_tx2.g_data_bit[6].a_tx_data_bit                         proven          Tricustom14  Infinite  23.165 s 
+[142] uart_sec_top.u_tx2.g_data_bit[6].a_tx_data_bit:precondition1           covered         J      664 - 30722  11.186 s    
+[143] uart_sec_top.u_tx2.g_data_bit[7].a_tx_data_bit                         undetermined    C2custom10  20481 -   7.968 s   
+[144] uart_sec_top.u_tx2.g_data_bit[7].a_tx_data_bit:precondition1           covered         J      667 - 35842  14.038 s    
+[145] uart_sec_top.u_tx2.g_data_bit[8].a_tx_data_bit                         proven          Tri    Infinite    57.474 s     
+[146] uart_sec_top.u_tx2.g_data_bit[8].a_tx_data_bit:precondition1           covered         J      668 - 40962  16.166 s    
+[147] uart_sec_top.u_tx2.a_tx_stop_bit                                       undetermined    Oh      5123 -     280.050 s    
+[148] uart_sec_top.u_tx2.a_tx_stop_bit:precondition1                         covered         J      5122 - 46082  20.121 s   
+[149] uart_sec_top.u_rx2.as_rx_enb_one_cycle:precondition1                   covered         Ht          160    4.542 s      
+[150] uart_sec_top.u_rx2.c_rx_frame_starts                                   covered         N         2 - 4    0.006 s      
+[151] uart_sec_top.u_rx2.c_rx_frame_done                                     covered         J      672 - 49125  36.427 s    
+[152] uart_sec_top.u_rx2.a_rx_starts                                         proven          Hp     Infinite    1.021 s      
+[153] uart_sec_top.u_rx2.a_rx_starts:precondition1                           covered         N         2 - 3    0.010 s      
+[154] uart_sec_top.u_rx2.a_start_data                                        proven          Hp     Infinite    1.021 s      
+[155] uart_sec_top.u_rx2.a_start_data:precondition1                          covered         Ht          160    4.705 s      
+[156] uart_sec_top.u_rx2.a_data_stop                                         proven          Hp     Infinite    1.021 s      
+[157] uart_sec_top.u_rx2.a_data_stop:precondition1                           covered         J      668 - 46244  24.879 s    
+[158] uart_sec_top.u_rx2.a_good_stop                                         proven          Hp     Infinite    1.021 s      
+[159] uart_sec_top.u_rx2.a_good_stop:precondition1                           covered         J      669 - 49124  29.265 s    
+[160] uart_sec_top.u_rx2.a_bad_stop                                          proven          Hp     Infinite    3.322 s      
+[161] uart_sec_top.u_rx2.a_bad_stop:precondition1                            covered         J      671 - 49124  32.064 s    
+[162] uart_sec_top.u_rx2.a_rx_sync_one_cycle                                 proven          Hp     Infinite    3.322 s      
+[163] uart_sec_top.u_rx2.a_rx_sync_one_cycle:precondition1                   covered         N         3 - 4    0.006 s      
+[164] uart_sec_top.u_rx2.a_rx_valid_one_cycle                                proven          Hp     Infinite    3.322 s      
+[165] uart_sec_top.u_rx2.a_rx_valid_one_cycle:precondition1                  covered         J      672 - 49125  36.427 s    
+
+==============================================================
+ASSUMPTIONS
+==============================================================
+
+-------------------------------------------------------------------------------
+       Name    |  Expression  |  Location     |  Status      |  Dependencies                  
+-------------------------------------------------------------------------------
+[1]   <embedded>::uart_sec_top.u_tx1.as_wr_enb_1_cycle  u_tx1.as_wr_enb_1_cycle  N/A temporary
+[2]   <embedded>::uart_sec_top.u_tx1.as_tx_enb_restarts  u_tx1.as_tx_enb_restarts  N/A temporary
+[3]   <embedded>::uart_sec_top.u_tx1.as_tx_enb_starts  u_tx1.as_tx_enb_starts  N/A temporary  
+[4]   <embedded>::uart_sec_top.u_tx1.as_tx_gap  u_tx1.as_tx_gap  N/A temporary                
+[5]   <embedded>::uart_sec_top.u_tx1.as_tx_enb_quiet_after_sync  u_tx1.as_tx_enb_quiet_after_sync  N/A temporary
+[6]   <embedded>::uart_sec_top.u_tx1.as_tx_enb_fair  u_tx1.as_tx_enb_fair  N/A temporary      
+[7]   <embedded>::uart_sec_top.u_rx1.as_rx_enb_one_cycle  u_rx1.as_rx_enb_one_cycle  N/A temporary
+[8]   <embedded>::uart_sec_top.u_tx2.as_wr_enb_1_cycle  u_tx2.as_wr_enb_1_cycle  N/A temporary
+[9]   <embedded>::uart_sec_top.u_tx2.as_tx_enb_restarts  u_tx2.as_tx_enb_restarts  N/A temporary
+[10]  <embedded>::uart_sec_top.u_tx2.as_tx_enb_starts  u_tx2.as_tx_enb_starts  N/A temporary  
+[11]  <embedded>::uart_sec_top.u_tx2.as_tx_gap  u_tx2.as_tx_gap  N/A temporary                
+[12]  <embedded>::uart_sec_top.u_tx2.as_tx_enb_quiet_after_sync  u_tx2.as_tx_enb_quiet_after_sync  N/A temporary
+[13]  <embedded>::uart_sec_top.u_tx2.as_tx_enb_fair  u_tx2.as_tx_enb_fair  N/A temporary      
+[14]  <embedded>::uart_sec_top.u_rx2.as_rx_enb_one_cycle  u_rx2.as_rx_enb_one_cycle  N/A temporary

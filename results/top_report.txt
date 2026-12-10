@@ -1,0 +1,132 @@
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+    Host Name: cadpc01.ee.columbia.edu
+    User Name: kb3643
+    Printed on: Wednesday, Dec 9, 2026 06:17:47 PM EST
+    Working Directory: /homes/user/stud/fall26/kb3643/tt_um_uart
+
+
+==============================================================
+RESULTS
+==============================================================
+
+---------------------------------------------------------------------------------------------------------------------------------------
+       Name                                                                           |    Result    |  Engine  |  Bound  |  Time    
+---------------------------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]----------------------------------------------------------------------------------------------------------------------
+[1]   tt_um_blonghi_uart.c_top_tx_starts                                                   covered         N             2    0.036 s      
+[2]   tt_um_blonghi_uart.c_top_tx_low                                                      covered         N             3    0.005 s      
+[3]   tt_um_blonghi_uart.c_top_rx_starts                                                   covered         N             4    0.004 s      
+[4]   tt_um_blonghi_uart.c_top_rx_valid                                                    covered         J      1183 - 49125  21.734 s   
+[5]   tt_um_blonghi_uart.a_top_tx_count_range                                              proven          Hp     Infinite    0.004 s      
+[6]   tt_um_blonghi_uart.a_top_rx_count_range                                              proven          Hp     Infinite    0.004 s      
+[7]   tt_um_blonghi_uart.a_top_tx_sync_resets                                              proven          Hp     Infinite    0.004 s      
+[8]   tt_um_blonghi_uart.a_top_tx_sync_resets:precondition1                                covered         N             2    0.036 s      
+[9]   tt_um_blonghi_uart.a_top_rx_sync_resets                                              proven          Hp     Infinite    0.005 s      
+[10]  tt_um_blonghi_uart.a_top_rx_sync_resets:precondition1                                covered         N         3 - 4    0.004 s      
+[11]  tt_um_blonghi_uart.a_top_idle_high                                                   proven          Tricustom14  Infinite  12.004 s 
+[12]  tt_um_blonghi_uart.a_top_idle_high:precondition1                                     covered         PRE           1    0.000 s      
+[13]  tt_um_blonghi_uart.a_top_byte_stable                                                 proven          Hp     Infinite    0.005 s      
+[14]  tt_um_blonghi_uart.a_top_byte_stable:precondition1                                   covered         N             2    0.036 s      
+[15]  tt_um_blonghi_uart.a_top_uio_oe                                                      proven          PRE    Infinite    0.000 s      
+[16]  tt_um_blonghi_uart.a_top_unused_uo                                                   proven          PRE    Infinite    0.000 s      
+[17]  tt_um_blonghi_uart.a_top_unused_uio                                                  proven          PRE    Infinite    0.000 s      
+[18]  tt_um_blonghi_uart.a_top_rx_data_pins                                                proven          PRE    Infinite    0.000 s      
+[19]  tt_um_blonghi_uart.a_top_rx_valid_one_cycle                                          proven          Hp     Infinite    0.363 s      
+[20]  tt_um_blonghi_uart.a_top_rx_valid_one_cycle:precondition1                            covered         J      1183 - 49125  21.734 s   
+[21]  tt_um_blonghi_uart.u_baudrate_generator.c_tx_fires                                   covered         J      1170 - 5122  0.552 s     
+[22]  tt_um_blonghi_uart.u_baudrate_generator.c_rx_fires                                   covered         Ht          160    1.102 s      
+[23]  tt_um_blonghi_uart.u_baudrate_generator.a_rx_upper_bound                             proven          Hp     Infinite    0.009 s      
+[24]  tt_um_blonghi_uart.u_baudrate_generator.a_rx_enb_on_time                             proven          Hp     Infinite    253.305 s    
+[25]  tt_um_blonghi_uart.u_baudrate_generator.a_rx_enb_on_time:precondition1               covered         Ht          163    1.433 s      
+[26]  tt_um_blonghi_uart.u_baudrate_generator.a_tx_count_reset                             proven          Hp     Infinite    0.010 s      
+[27]  tt_um_blonghi_uart.u_baudrate_generator.a_tx_count_reset:precondition1               covered         N             2    0.036 s      
+[28]  tt_um_blonghi_uart.u_baudrate_generator.a_tx_counts_up                               proven          Hp     Infinite    0.005 s      
+[29]  tt_um_blonghi_uart.u_baudrate_generator.a_tx_counts_up:precondition1                 covered         PRE           1    0.000 s      
+[30]  tt_um_blonghi_uart.u_baudrate_generator.a_rx_continues                               proven          Tricustom14  Infinite  45.983 s 
+[31]  tt_um_blonghi_uart.u_baudrate_generator.a_rx_continues:precondition1                 covered         L      391 - 483   16.080 s     
+[32]  tt_um_blonghi_uart.u_transmitter.as_wr_enb_1_cycle:precondition1                     covered         PRE           1    0.000 s      
+[33]  tt_um_blonghi_uart.u_transmitter.as_tx_enb_restarts:precondition1                    unprocessed     ?          1 -     0.000 s      disabled
+[34]  tt_um_blonghi_uart.u_transmitter.as_tx_enb_starts:precondition1                      unprocessed     ?          1 -     0.000 s      disabled
+[35]  tt_um_blonghi_uart.u_transmitter.as_tx_gap:precondition1                             unprocessed     ?          1 -     0.000 s      disabled
+[36]  tt_um_blonghi_uart.u_transmitter.as_tx_enb_quiet_after_sync:precondition1            unprocessed     ?          1 -     0.000 s      disabled
+[37]  tt_um_blonghi_uart.u_transmitter.c_tx_frame_starts                                   covered         N             2    0.036 s      
+[38]  tt_um_blonghi_uart.u_transmitter.c_tx_frame_done                                     covered         J      1184 - 51203  24.192 s   
+[39]  tt_um_blonghi_uart.u_transmitter.c_tx_back_to_back                                   covered         J      5124 - 51204  26.268 s   
+[40]  tt_um_blonghi_uart.u_transmitter.c_tx_busy_write                                     covered         N         2 - 3    0.005 s      
+[41]  tt_um_blonghi_uart.u_transmitter.c_tx_data_one                                       covered         J      1171 - 5123  0.954 s     
+[42]  tt_um_blonghi_uart.u_transmitter.a_idle_high                                         proven          Tricustom14  Infinite  12.004 s 
+[43]  tt_um_blonghi_uart.u_transmitter.a_idle_high:precondition1                           covered         PRE           1    0.000 s      
+[44]  tt_um_blonghi_uart.u_transmitter.a_tx_pulls_low                                      proven          Hp     Infinite    0.364 s      
+[45]  tt_um_blonghi_uart.u_transmitter.a_tx_pulls_low:precondition1                        covered         PRE           1    0.000 s      
+[46]  tt_um_blonghi_uart.u_transmitter.a_tx_pulls_low:precondition2                        covered         N             2    0.036 s      
+[47]  tt_um_blonghi_uart.u_transmitter.a_tx_sync_fires                                     proven          PRE    Infinite    0.000 s      
+[48]  tt_um_blonghi_uart.u_transmitter.a_tx_sync_fires:precondition1                       covered         PRE           1    0.000 s      
+[49]  tt_um_blonghi_uart.u_transmitter.a_byte_stable                                       proven          Hp     Infinite    0.010 s      
+[50]  tt_um_blonghi_uart.u_transmitter.a_byte_stable:precondition1                         covered         N             2    0.036 s      
+[51]  tt_um_blonghi_uart.u_transmitter.a_start_data                                        undetermined    Bcustom2     (390)  237.780 s   
+[52]  tt_um_blonghi_uart.u_transmitter.a_start_data:precondition1                          covered         N             2    0.036 s      
+[53]  tt_um_blonghi_uart.u_transmitter.a_data_stop                                         undetermined    Bcustom2    (2166)  63.949 s    
+[54]  tt_um_blonghi_uart.u_transmitter.a_data_stop:precondition1                           covered         J      1171 - 5123  0.954 s     
+[55]  tt_um_blonghi_uart.u_transmitter.a_stop_idle                                         proven          Hp     Infinite    0.364 s      
+[56]  tt_um_blonghi_uart.u_transmitter.a_stop_idle:precondition1                           covered         J      1178 - 46082  14.260 s   
+[57]  tt_um_blonghi_uart.u_transmitter.a_stop_idle:precondition2                           unreachable     Oh     Infinite    48.005 s     
+[58]  tt_um_blonghi_uart.u_transmitter.a_tx_sync_one_cycle                                 proven          Hp     Infinite    0.364 s      
+[59]  tt_um_blonghi_uart.u_transmitter.a_tx_sync_one_cycle:precondition1                   covered         N             2    0.036 s      
+[60]  tt_um_blonghi_uart.u_transmitter.a_busy_write_ignored                                proven          Hp     Infinite    0.364 s      
+[61]  tt_um_blonghi_uart.u_transmitter.a_busy_write_ignored:precondition1                  covered         N         2 - 3    0.005 s      
+[62]  tt_um_blonghi_uart.u_transmitter.a_tx_start_bit_low                                  proven          Hp     Infinite    1.138 s      
+[63]  tt_um_blonghi_uart.u_transmitter.a_tx_start_bit_low:precondition1                    covered         N         2 - 3    0.005 s      
+[64]  tt_um_blonghi_uart.u_transmitter.g_data_bit[1].a_tx_data_bit                         proven          Tricustom14  Infinite  16.341 s 
+[65]  tt_um_blonghi_uart.u_transmitter.g_data_bit[1].a_tx_data_bit:precondition1           covered         J      5120 - 5122  0.552 s     
+[66]  tt_um_blonghi_uart.u_transmitter.g_data_bit[2].a_tx_data_bit                         proven          Tricustom14  Infinite  19.036 s 
+[67]  tt_um_blonghi_uart.u_transmitter.g_data_bit[2].a_tx_data_bit:precondition1           covered         J      1171 - 10242  1.506 s    
+[68]  tt_um_blonghi_uart.u_transmitter.g_data_bit[3].a_tx_data_bit                         proven          Tricustom14  Infinite  15.768 s 
+[69]  tt_um_blonghi_uart.u_transmitter.g_data_bit[3].a_tx_data_bit:precondition1           covered         J      1173 - 15362  2.720 s    
+[70]  tt_um_blonghi_uart.u_transmitter.g_data_bit[4].a_tx_data_bit                         proven          Tricustom14  Infinite  18.462 s 
+[71]  tt_um_blonghi_uart.u_transmitter.g_data_bit[4].a_tx_data_bit:precondition1           covered         J      1174 - 20482  3.854 s    
+[72]  tt_um_blonghi_uart.u_transmitter.g_data_bit[5].a_tx_data_bit                         proven          Tricustom14  Infinite  35.561 s 
+[73]  tt_um_blonghi_uart.u_transmitter.g_data_bit[5].a_tx_data_bit:precondition1           covered         J      1174 - 25602  5.299 s    
+[74]  tt_um_blonghi_uart.u_transmitter.g_data_bit[6].a_tx_data_bit                         proven          Tricustom14  Infinite  23.558 s 
+[75]  tt_um_blonghi_uart.u_transmitter.g_data_bit[6].a_tx_data_bit:precondition1           covered         J      1174 - 30722  6.869 s    
+[76]  tt_um_blonghi_uart.u_transmitter.g_data_bit[7].a_tx_data_bit                         proven          Tricustom14  Infinite  28.611 s 
+[77]  tt_um_blonghi_uart.u_transmitter.g_data_bit[7].a_tx_data_bit:precondition1           covered         J      1175 - 35842  9.081 s    
+[78]  tt_um_blonghi_uart.u_transmitter.g_data_bit[8].a_tx_data_bit                         proven          Tricustom14  Infinite  20.205 s 
+[79]  tt_um_blonghi_uart.u_transmitter.g_data_bit[8].a_tx_data_bit:precondition1           covered         J      1176 - 40962  11.401 s   
+[80]  tt_um_blonghi_uart.u_transmitter.a_tx_stop_bit                                       proven          Tricustom14  Infinite  24.965 s 
+[81]  tt_um_blonghi_uart.u_transmitter.a_tx_stop_bit:precondition1                         covered         J      5122 - 46082  14.260 s   
+[82]  tt_um_blonghi_uart.u_receiver.as_rx_enb_one_cycle:precondition1                      covered         Ht          160    1.102 s      
+[83]  tt_um_blonghi_uart.u_receiver.c_rx_frame_starts                                      covered         N             4    0.004 s      
+[84]  tt_um_blonghi_uart.u_receiver.c_rx_frame_done                                        covered         J      1183 - 49125  21.734 s   
+[85]  tt_um_blonghi_uart.u_receiver.a_rx_starts                                            proven          Hp     Infinite    0.005 s      
+[86]  tt_um_blonghi_uart.u_receiver.a_rx_starts:precondition1                              covered         N         2 - 3    0.005 s      
+[87]  tt_um_blonghi_uart.u_receiver.a_start_data                                           proven          Hp     Infinite    0.005 s      
+[88]  tt_um_blonghi_uart.u_receiver.a_start_data:precondition1                             covered         Ht          160    1.293 s      
+[89]  tt_um_blonghi_uart.u_receiver.a_data_stop                                            proven          Hp     Infinite    0.009 s      
+[90]  tt_um_blonghi_uart.u_receiver.a_data_stop:precondition1                              covered         J      1179 - 46244  15.909 s   
+[91]  tt_um_blonghi_uart.u_receiver.a_good_stop                                            proven          Hp     Infinite    0.009 s      
+[92]  tt_um_blonghi_uart.u_receiver.a_good_stop:precondition1                              covered         J      1181 - 49124  17.493 s   
+[93]  tt_um_blonghi_uart.u_receiver.a_bad_stop                                             proven          Hp     Infinite    0.364 s      
+[94]  tt_um_blonghi_uart.u_receiver.a_bad_stop:precondition1                               covered         J      1182 - 49124  19.705 s   
+[95]  tt_um_blonghi_uart.u_receiver.a_rx_sync_one_cycle                                    proven          Hp     Infinite    0.364 s      
+[96]  tt_um_blonghi_uart.u_receiver.a_rx_sync_one_cycle:precondition1                      covered         N         3 - 4    0.004 s      
+[97]  tt_um_blonghi_uart.u_receiver.a_rx_valid_one_cycle                                   proven          Hp     Infinite    0.364 s      
+[98]  tt_um_blonghi_uart.u_receiver.a_rx_valid_one_cycle:precondition1                     covered         J      1183 - 49125  21.734 s   
+
+==============================================================
+ASSUMPTIONS
+==============================================================
+
+-------------------------------------------------------------------------------
+       Name    |  Expression  |  Location     |  Status      |  Dependencies                  
+-------------------------------------------------------------------------------
+[1]   <embedded>::tt_um_blonghi_uart.u_transmitter.as_wr_enb_1_cycle  u_transmitter.as_wr_enb_1_cycle  N/A temporary
+[2]   <embedded>::tt_um_blonghi_uart.u_transmitter.as_tx_enb_restarts  u_transmitter.as_tx_enb_restarts  N/A temporary
+[3]   <embedded>::tt_um_blonghi_uart.u_transmitter.as_tx_enb_starts  u_transmitter.as_tx_enb_starts  N/A temporary
+[4]   <embedded>::tt_um_blonghi_uart.u_transmitter.as_tx_gap  u_transmitter.as_tx_gap  N/A temporary
+[5]   <embedded>::tt_um_blonghi_uart.u_transmitter.as_tx_enb_quiet_after_sync  u_transmitter.as_tx_enb_quiet_after_sync  N/A temporary
+[6]   <embedded>::tt_um_blonghi_uart.u_transmitter.as_tx_enb_fair  u_transmitter.as_tx_enb_fair  N/A temporary
+[7]   <embedded>::tt_um_blonghi_uart.u_receiver.as_rx_enb_one_cycle  u_receiver.as_rx_enb_one_cycle  N/A temporary
